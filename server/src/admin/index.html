@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Proxify admin</title>
+  <style>
+    :root { --bg: #0c0818; --panel: #160f2b; --line: #2b1f4d; --text: #ece8f7; --muted: #9f95bd; --accent: #8b5cf6; --ok: #34d399; --warn: #fbbf24; --bad: #f87171; color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.5 system-ui, -apple-system, 'Segoe UI', sans-serif; }
+    header { display: flex; align-items: center; justify-content: space-between; padding: 14px 24px; border-bottom: 1px solid var(--line); }
+    header b { font-size: 16px; }
+    main { padding: 20px 24px; max-width: 1400px; margin: 0 auto; }
+    .muted { color: var(--muted); }
+    .small { font-size: 12px; }
+    .row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+    .grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-bottom: 20px; }
+    .card { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 16px; }
+    .stat b { display: block; font-size: 20px; }
+    input, button, textarea { font: inherit; color: inherit; }
+    input, textarea { background: #0f0a20; border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; }
+    input:focus, textarea:focus { outline: 1px solid var(--accent); }
+    button { background: #231848; border: 1px solid var(--line); border-radius: 8px; padding: 7px 12px; cursor: pointer; }
+    button:hover { border-color: var(--accent); }
+    button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    button.danger { border-color: #7f1d1d; color: var(--bad); }
+    button:disabled { opacity: .5; cursor: default; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { text-align: left; padding: 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { color: var(--muted); font-weight: 500; font-size: 12px; }
+    tbody tr { cursor: pointer; }
+    tbody tr:hover, tbody tr.sel { background: #1d1438; }
+    .badge { display: inline-block; padding: 1px 8px; border-radius: 99px; font-size: 11px; border: 1px solid var(--line); margin-right: 4px; }
+    .badge.ok { color: var(--ok); border-color: #065f46; }
+    .badge.warn { color: var(--warn); border-color: #78350f; }
+    .badge.bad { color: var(--bad); border-color: #7f1d1d; }
+    dl { display: grid; grid-template-columns: 150px 1fr; gap: 4px 12px; margin: 0; }
+    dt { color: var(--muted); }
+    dd { margin: 0; word-break: break-all; }
+    h2 { font-size: 15px; margin: 0 0 12px; }
+    h3 { font-size: 13px; margin: 18px 0 8px; color: var(--muted); font-weight: 500; text-transform: uppercase; letter-spacing: .04em; }
+    .actions form { display: flex; gap: 8px; margin-bottom: 8px; flex-wrap: wrap; }
+    .actions input { flex: 1; min-width: 120px; }
+    .log { list-style: none; padding: 0; margin: 0; }
+    .log li { padding: 6px 0; border-bottom: 1px solid var(--line); }
+    .login { max-width: 420px; margin: 12vh auto; }
+    .error { color: var(--bad); }
+    .toast { position: fixed; bottom: 20px; right: 20px; background: var(--panel); border: 1px solid var(--accent); border-radius: 10px; padding: 10px 14px; }
+    a { color: #c4b5fd; }
+    @media (max-width: 900px) { .grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div id="app"></div>
+  <script src="/admin/app.js"></script>
+</body>
+</html>

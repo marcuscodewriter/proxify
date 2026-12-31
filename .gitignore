@@ -1,0 +1,14 @@
+node_modules/
+out/
+dist/
+*.tsbuildinfo
+.DS_Store
+
+# Secrets and live data: never commit these.
+.env
+.env.*
+!.env.example
+server/data/
+*.p12
+*.pfx
+*.p8

@@ -1,0 +1,16 @@
+# Only server/src, src/shared and website are copied into the image; keep everything else out of the build context.
+.git
+node_modules
+out
+dist
+docs
+resources
+test
+server/test
+server/data
+server/docs
+**/.env
+**/.env.*
+*.p8
+*.p12
+*.pfx

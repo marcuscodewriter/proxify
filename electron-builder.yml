@@ -1,0 +1,54 @@
+appId: app.proxify.desktop
+productName: Proxify
+copyright: Copyright © 2026 Proxify
+directories:
+  buildResources: resources
+  output: dist
+files:
+  - out/**
+  - resources/**
+  - package.json
+asarUnpack:
+  - resources/**
+# Makes the build write latest.yml / latest-mac.yml / latest-linux.yml next to the installers; upload them
+# together. The app ignores this URL and reads updates from <API_URL>/v1/updates/, which redirects to DOWNLOADS_URL.
+publish:
+  provider: generic
+  url: https://api.proxifyme.app/v1/updates/
+# Installer names carry no version so the website can link to the "latest" file and never go stale.
+win:
+  icon: resources/icon.png
+  target:
+    - target: nsis
+      arch: [x64, arm64]
+    - target: portable
+      arch: [x64]
+  # Code signing: see docs/DEPLOYMENT.md part 5. Add azureSignOptions here once your signing account is verified.
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  artifactName: ${productName}-Setup-${arch}.${ext}
+portable:
+  artifactName: ${productName}-Portable-x64.${ext}
+mac:
+  icon: resources/icon.png
+  category: public.app-category.utilities
+  # Signing and notarization run automatically when CSC_LINK and the APPLE_API_* variables are set.
+  hardenedRuntime: true
+  target:
+    - target: dmg
+      arch: [x64, arm64]
+    # Auto-update on macOS installs from the zip; the dmg is for first-time downloads.
+    - target: zip
+      arch: [x64, arm64]
+  artifactName: ${productName}-mac-${arch}.${ext}
+linux:
+  icon: resources/icon.png
+  category: Network
+  synopsis: Route any app through private residential and mobile proxies
+  target:
+    - AppImage
+    - deb
+  artifactName: ${productName}-linux-${arch}.${ext}
+  maintainer: Proxify <support@proxifyme.app>

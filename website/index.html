@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proxify: residential and mobile proxies for every app</title>
+  <meta name="description" content="Route any app on Windows, macOS or Linux through private residential and mobile proxies. Pick a country or city, switch IPs instantly, and check for blacklisting in one click.">
+  <link rel="icon" href="/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body data-downloads="%DOWNLOADS_URL%">
+  <header class="nav">
+    <a class="brand" href="/"><img src="/logo.svg" alt="" width="30" height="30"> Proxify</a>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a class="btn btn-small" href="#download">Download</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Private proxies for <span class="grad">every app</span> on your computer</h1>
+      <p class="lead">Pick a country, city or carrier and route any browser window or application through real residential and mobile IPs. New IP in one click, with no configuration.</p>
+      <div class="cta">
+        <a class="btn btn-primary" id="primary-download" href="#download">Download for your computer</a>
+        <a class="btn" href="#pricing">See pricing</a>
+      </div>
+      <p class="muted small" id="primary-note">Free to install. Windows, macOS and Linux.</p>
+    </section>
+
+    <section id="features" class="features">
+      <div class="card">
+        <h3>Per-app and per-window proxies</h3>
+        <p>Give each application, or each browser window, its own proxy and location. Everything else on your computer stays on your normal connection.</p>
+      </div>
+      <div class="card">
+        <h3>Instant IP changes</h3>
+        <p>Rotate to a new IP or switch an app to another proxy and its open connections move over immediately; there is nothing to restart.</p>
+      </div>
+      <div class="card">
+        <h3>Many sessions, one setup</h3>
+        <p>Generate dozens of sticky sessions from one proxy, check each against Spamhaus blacklists, and keep the clean ones.</p>
+      </div>
+      <div class="card">
+        <h3>Every country and city</h3>
+        <p>Residential and mobile IPs worldwide, with city, ZIP and carrier targeting and sessions that keep the same IP for up to 24 hours.</p>
+      </div>
+    </section>
+
+    <section id="pricing" class="pricing">
+      <h2>Simple pricing</h2>
+      <p class="muted">Monthly plans give the best price per GB. Pay as you go needs no subscription and never expires.</p>
+      <div class="plans" id="plans"></div>
+      <h3 class="payg-title">Pay as you go</h3>
+      <div class="plans payg" id="payg"></div>
+      <p class="muted small">Prices in USD. Buy and manage your plan inside the app.</p>
+    </section>
+
+    <section id="download" class="download">
+      <h2>Download Proxify</h2>
+      <p class="muted" id="download-note">Choose the installer for your computer.</p>
+      <div class="downloads">
+        <div class="card os" data-os="windows">
+          <h3>Windows</h3>
+          <p class="muted small">Windows 10 and 11</p>
+          <a class="btn btn-primary" data-file="Proxify-Setup-x64.exe">Installer (64-bit)</a>
+          <a class="btn" data-file="Proxify-Setup-arm64.exe">Installer (ARM)</a>
+          <a class="btn" data-file="Proxify-Portable-x64.exe">Portable (no install)</a>
+        </div>
+        <div class="card os" data-os="mac">
+          <h3>macOS</h3>
+          <p class="muted small">macOS 12 or later</p>
+          <a class="btn btn-primary" data-file="Proxify-mac-arm64.dmg">Apple silicon (M1 and later)</a>
+          <a class="btn" data-file="Proxify-mac-x64.dmg">Intel</a>
+        </div>
+        <div class="card os" data-os="linux">
+          <h3>Linux</h3>
+          <p class="muted small">64-bit distributions</p>
+          <a class="btn btn-primary" data-file="Proxify-linux-x86_64.AppImage">AppImage</a>
+          <a class="btn" data-file="Proxify-linux-amd64.deb">Debian / Ubuntu (.deb)</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span class="muted small">© <span id="year">2026</span> Proxify</span>
+    <nav class="small">
+      <a href="/terms">Terms</a>
+      <a href="/privacy">Privacy</a>
+      <a href="/acceptable-use">Acceptable use</a>
+      <a href="mailto:support@proxifyme.app">Support</a>
+    </nav>
+  </footer>
+  <script src="/site.js"></script>
+</body>
+</html>
